@@ -1,0 +1,11 @@
+C:\Users\labsfiap\Desktop\CadNomeCli\CadNomeCli\bin\Debug\CadNomeCli.exe.config
+C:\Users\labsfiap\Desktop\CadNomeCli\CadNomeCli\bin\Debug\CadNomeCli.exe
+C:\Users\labsfiap\Desktop\CadNomeCli\CadNomeCli\bin\Debug\CadNomeCli.pdb
+C:\Users\labsfiap\Desktop\CadNomeCli\CadNomeCli\obj\Debug\CadNomeCli.csproj.AssemblyReference.cache
+C:\Users\labsfiap\Desktop\CadNomeCli\CadNomeCli\obj\Debug\CadNomeCli.Properties.Resources.resources
+C:\Users\labsfiap\Desktop\CadNomeCli\CadNomeCli\obj\Debug\CadNomeCli.csproj.GenerateResource.cache
+C:\Users\labsfiap\Desktop\CadNomeCli\CadNomeCli\obj\Debug\CadNomeCli.csproj.CoreCompileInputs.cache
+C:\Users\labsfiap\Desktop\CadNomeCli\CadNomeCli\obj\Debug\CadNomeCli.exe
+C:\Users\labsfiap\Desktop\CadNomeCli\CadNomeCli\obj\Debug\CadNomeCli.pdb
+C:\Users\labsfiap\Desktop\CadNomeCli\CadNomeCli\obj\Debug\CadNomeCli.exe.config
+C:\Users\labsfiap\Desktop\CadNomeCli\CadNomeCli\obj\Debug\CadNomeCli.Form1.resources
